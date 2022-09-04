@@ -1,4 +1,8 @@
-When working on creating the Linux virtual machine, a step came up that prompted me to create a username and password for the system that was not listed in the instructions for the assignment. This is what it looked like here below. 
+When working on creating the Linux virtual machine, a step came up that prompted me to create a username and password for the system that was not listed in the instructions for the assignment. Copy and Paste the link below in a new window to see what the prompt looks like.
 
 C:\Users\megan.mcmenamin\Desktop\2022-09-04 17_31_15-Window.png
+
+I created the username meganm213 with a password and continued on. 
+
+Another step that wasn't in the directions specifically was that you need to do a system restart within VMware to finish the installation of Linux. Other than that, everything was smooth sailing. 
 
