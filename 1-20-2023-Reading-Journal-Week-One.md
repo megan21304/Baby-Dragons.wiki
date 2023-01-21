@@ -1,6 +1,6 @@
 This is the reading journal for 3 articles and 1 video that was assigned this week. They are all labeled. I was also unable to get the images in the doc to post into the wiki. 
 
-**Binary Numbers Youtube Video **
+**Binary Numbers Youtube Video**
 
        The video goes through and explains that binary is a base ten system, what positional notation is, and how the binary system works with tons of visual examples. It also explains why we use the base ten system and acknowledges that there are several other numeral base systems as well. The video also goes on to explain what alphanumeric is with examples in addition to URL shorteners. 
        I really liked the simple and quick explanations he gives in the video. He also makes jokes and moves on to topics smoothly which helps to keep me engaged in the video instead of spacing out. I also didn’t know what URL shorteners were before this video too so it was nice to learn something new in addition to having a refresher on how binary works. 
