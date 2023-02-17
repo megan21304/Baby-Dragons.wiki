@@ -1,0 +1,1 @@
+I was able to complete this lab without any issues. I used my desktop PC at home and actually learned a lot about my own PC and what modifications I can make to it with its current hardware. It was really interesting and actually kinda fun to do this lab too. 
