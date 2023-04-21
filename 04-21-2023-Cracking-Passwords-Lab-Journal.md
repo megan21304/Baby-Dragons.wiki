@@ -1,0 +1,1 @@
+In this lab, I had a few issues that I ran into. I realized that the program does not work with 7z files so I had to rezip the text file into a zip file and had to remake the hashfile.txt and redo the password. Other than that, once I figured that issue out, the lab was smooth sailing and it was interesting to learn a program that can crack passwords on files. 
